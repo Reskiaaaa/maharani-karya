@@ -1,0 +1,26 @@
+# Berkas yang dibuat saat aplikasi berjalan
+application/logs/*
+!application/logs/index.html
+!application/logs/.htaccess
+application/cache/*
+!application/cache/index.html
+!application/cache/.htaccess
+!application/cache/sessions/
+application/cache/sessions/*
+!application/cache/sessions/index.html
+assets/uploads/stocks/*
+!assets/uploads/stocks/index.html
+!assets/uploads/stocks/.htaccess
+!assets/uploads/stocks/contoh-*.jpg
+
+# Konfigurasi lokal / rahasia
+.env
+*.env
+application/config/local.php
+
+# Editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
